@@ -1,37 +1,28 @@
-![logo](https://github.com/samratc252007/samratc252007/blob/main/Samrat%20choudhury.png)
+<div align="center">
 
-<h1 align="center">Hi 👋, I'm Samrat Choudhury</h1>
-<h3 align="center">A passionate Software developer from India</h3>
+<img src="./header.svg" width="100%" alt="Samrat Choudhury — Shinobi Profile"/>
 
-<img align="right" alt="coding" width="400" src="https://camo.githubusercontent.com/d972b3fdd96f5bcda3cb22db4be78c78db577b6a4aa58d779523cc1f598f1e8d/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=FF4D4D&center=true&vCenter=true&width=700&lines=Believe+it+%E2%80%94+then+ship+it+%F0%9F%A5%B7;C+%2F+C%2B%2B+%E2%80%A2+JavaScript+%E2%80%A2+Tailwind;Currently+training%3A+C%2B%2B%2C+Ruby%2C+Linux%2C+PHP;Professional+caffeine-to-code+converter+%E2%98%95" alt="Typing SVG"/>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=samratc252007&label=Profile%20views&color=0e75b6&style=flat" alt="samratc252007" /> </p>
+<img src="./arsenal.svg" width="100%" alt="Tools I fight with"/>
 
-- 🌱 I’m currently learning **C++,Ruby,Linux,PHP**
+<img src="./idcard.svg" width="100%" alt="Shinobi ID and training log"/>
 
-- 💬 Ask me about **C,C++,HTML,CSS,Javascript,Bootstrap,Tailwind,**
+### ⚔️ Stats from the field
 
-- 📫 How to reach me **samrat252007@gmail.com**
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=samratc252007&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1328&title_color=ff4d4d&icon_color=4d8dff&text_color=c9d1f0&count_private=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samratc252007&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1328&title_color=ff4d4d&text_color=c9d1f0" />
 
-- ⚡ Fun fact **I’m a professional caffeine-to-code converter who spends 6 hours automating a 6-minute task.**
+<img width="85%" src="https://streak-stats.demolab.com?user=samratc252007&theme=tokyonight&hide_border=true&background=0D1328&ring=FF4D4D&fire=FF6B3B&currStreakLabel=FF4D4D" />
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/samratchou41387" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="samratchou4137" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/samrat25" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="samrat25" height="30" width="40" /></a>
-<a href="https://kaggle.com/samratc252007" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="samratc252007" height="30" width="40" /></a>
-<a href="https://instagram.com/weekend__drills" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="weekend__drills" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/@Weekenddrill" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="weekenddrill" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/samrat252007" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="samrat252007" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/4r9e7d0img" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="4r9e7d0img" height="30" width="40" /></a>
-<a href="https://www.hackerearth.com/@lifewithsamrat" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerearth.svg" alt="@lifewithsamrat" height="30" width="40" /></a>
-</p>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=samratc252007&bg_color=0d1328&color=c9d1f0&line=ff4d4d&point=4d8dff&area=true&area_color=ff4d4d&hide_border=true&title_color=ff4d4d" />
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+<img src="./connect.svg" width="100%" alt="Let's build something legendary"/>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=samratc252007&show_icons=true&locale=en&layout=compact" alt="samratc252007" /></p>
+<a href="mailto:samrat252007@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d1328?style=for-the-badge&logo=gmail&logoColor=ff4d4d"/></a>
+<a href="https://github.com/samratc252007"><img src="https://img.shields.io/badge/GitHub-0d1328?style=for-the-badge&logo=github&logoColor=white"/></a>
+<img src="https://komarev.com/ghpvc/?username=samratc252007&color=ff4d4d&style=for-the-badge&label=SHINOBI+VISITS"/>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=samratc252007&show_icons=true&locale=en" alt="samratc252007" /></p>
+<sub>🍃 "I don't give up on bugs — that's my ninja way."</sub>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=samratc252007&" alt="samratc252007" /></p>
+</div>
