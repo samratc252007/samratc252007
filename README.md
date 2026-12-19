@@ -2,9 +2,11 @@
 
 <img src="./header.svg" width="100%" alt="Samrat Choudhury — Shinobi Profile"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=FF4D4D&center=true&vCenter=true&width=700&lines=Believe+it+%E2%80%94+then+ship+it+%F0%9F%A5%B7;C+%2F+C%2B%2B+%E2%80%A2+JavaScript+%E2%80%A2+Tailwind;Currently+training%3A+C%2B%2B%2C+Ruby%2C+Linux%2C+PHP;Professional+caffeine-to-code+converter+%E2%98%95" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=FF4D4D&center=true&vCenter=true&width=700&lines=Believe+it+%E2%80%94+then+ship+it+%F0%9F%A5%B7;Co-Founder+%40+Meridian+Group+of+Education;Ran+tech+for+1%2C000%2B+delegates+%E2%80%94+zero+downtime;Founder+%40+Weekend+Drill+%F0%9F%8E%A5;B.Tech+IT+%40+RUAS+%E2%80%A2+CCNA+%E2%80%A2+DSA+in+C%2B%2B" alt="Typing SVG"/>
 
 <img src="./arsenal.svg" width="100%" alt="Tools I fight with"/>
+
+<img src="./missions.svg" width="100%" alt="Mission log"/>
 
 <img src="./idcard.svg" width="100%" alt="Shinobi ID and training log"/>
 
@@ -19,6 +21,8 @@
 
 <img src="./connect.svg" width="100%" alt="Let's build something legendary"/>
 
+<a href="https://www.linkedin.com/in/samrat25/"><img src="https://img.shields.io/badge/LinkedIn-0d1328?style=for-the-badge&logo=linkedin&logoColor=4d8dff"/></a>
+<a href="https://youtube.com/@Weekenddrill"><img src="https://img.shields.io/badge/Weekend_Drill-0d1328?style=for-the-badge&logo=youtube&logoColor=ff0000"/></a>
 <a href="mailto:samrat252007@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d1328?style=for-the-badge&logo=gmail&logoColor=ff4d4d"/></a>
 <a href="https://github.com/samratc252007"><img src="https://img.shields.io/badge/GitHub-0d1328?style=for-the-badge&logo=github&logoColor=white"/></a>
 <img src="https://komarev.com/ghpvc/?username=samratc252007&color=ff4d4d&style=for-the-badge&label=SHINOBI+VISITS"/>

@@ -7,7 +7,7 @@
 <circle cx="102" cy="135" r="40" fill="#1e2a55" stroke="#4d8dff" stroke-width="2"/>
 <text x="102" y="149" fill="#fff" font-size="38" font-weight="800" text-anchor="middle" font-family="Segoe UI,Arial">SC</text>
 <text x="102" y="200" fill="#fff" font-size="14" font-weight="700" text-anchor="middle" font-family="Segoe UI,Arial">Samrat Choudhury</text>
-<text x="102" y="218" fill="#ff4d4d" font-size="9" font-family='JetBrains Mono,Consolas,monospace' text-anchor="middle">SOFTWARE DEVELOPER</text>
+<text x="102" y="218" fill="#ff4d4d" font-size="9" font-family='JetBrains Mono,Consolas,monospace' text-anchor="middle">CO-FOUNDER · MERIDIAN</text>
 <g fill="#c9d1f0"><rect x='45' y='238' width='1' height='22'/>
 <rect x='49' y='238' width='2' height='22'/>
 <rect x='53' y='238' width='3' height='22'/>
@@ -39,16 +39,16 @@
 <rect x='157' y='238' width='2' height='22'/></g>
 <text x="102" y="278" fill="#3ddc84" font-size="9" font-family='JetBrains Mono,Consolas,monospace' text-anchor="middle">● ACTIVE DUTY</text></g>
 <text x="210" y="45" fill="#ff4d4d" font-size="12" font-family='JetBrains Mono,Consolas,monospace' letter-spacing="3">// MISSION DASHBOARD</text>
-<text x="210" y="75" fill="#fff" font-size="24" font-weight="700" font-family="Segoe UI,Arial">Training log</text>
+<text x="210" y="75" fill="#fff" font-size="24" font-weight="700" font-family="Segoe UI,Arial">Stats from the field</text>
 <g font-family='JetBrains Mono,Consolas,monospace'>
-<text x="210" y="120" fill="#5a6694" font-size="11">CURRENT TRAINING</text>
-<text x='210' y='145' fill='#dfe5ff' font-size='13'>C++</text><rect x='290' y='134' width='250' height='12' rx='6' fill='#1a2240'/><rect x='290' y='134' width='200' height='12' rx='6' fill='#ff6b3b'><animate attributeName='width' from='0' to='200' dur='1.5s' fill='freeze'/></rect><text x='550' y='145' fill='#9aa6d1' font-size='11'>80%</text>
-<text x='210' y='177' fill='#dfe5ff' font-size='13'>Ruby</text><rect x='290' y='166' width='250' height='12' rx='6' fill='#1a2240'/><rect x='290' y='166' width='112' height='12' rx='6' fill='#ff6b3b'><animate attributeName='width' from='0' to='112' dur='1.5s' fill='freeze'/></rect><text x='550' y='177' fill='#9aa6d1' font-size='11'>45%</text>
-<text x='210' y='209' fill='#dfe5ff' font-size='13'>Linux</text><rect x='290' y='198' width='250' height='12' rx='6' fill='#1a2240'/><rect x='290' y='198' width='150' height='12' rx='6' fill='#ff6b3b'><animate attributeName='width' from='0' to='150' dur='1.5s' fill='freeze'/></rect><text x='550' y='209' fill='#9aa6d1' font-size='11'>60%</text>
-<text x='210' y='241' fill='#dfe5ff' font-size='13'>PHP</text><rect x='290' y='230' width='250' height='12' rx='6' fill='#1a2240'/><rect x='290' y='230' width='125' height='12' rx='6' fill='#ff6b3b'><animate attributeName='width' from='0' to='125' dur='1.5s' fill='freeze'/></rect><text x='550' y='241' fill='#9aa6d1' font-size='11'>50%</text>
+<text x="210" y="120" fill="#5a6694" font-size="11">POWER LEVELS</text>
+<text x='210' y='145' fill='#dfe5ff' font-size='13'>C++/DSA</text><rect x='290' y='134' width='250' height='12' rx='6' fill='#1a2240'/><rect x='290' y='134' width='200' height='12' rx='6' fill='#ff6b3b'><animate attributeName='width' from='0' to='200' dur='1.5s' fill='freeze'/></rect><text x='550' y='145' fill='#9aa6d1' font-size='11'>80%</text>
+<text x='210' y='177' fill='#dfe5ff' font-size='13'>Networking</text><rect x='290' y='166' width='250' height='12' rx='6' fill='#1a2240'/><rect x='290' y='166' width='175' height='12' rx='6' fill='#ff6b3b'><animate attributeName='width' from='0' to='175' dur='1.5s' fill='freeze'/></rect><text x='550' y='177' fill='#9aa6d1' font-size='11'>70%</text>
+<text x='210' y='209' fill='#dfe5ff' font-size='13'>Leadership</text><rect x='290' y='198' width='250' height='12' rx='6' fill='#1a2240'/><rect x='290' y='198' width='215' height='12' rx='6' fill='#ff6b3b'><animate attributeName='width' from='0' to='215' dur='1.5s' fill='freeze'/></rect><text x='550' y='209' fill='#9aa6d1' font-size='11'>86%</text>
+<text x='210' y='241' fill='#dfe5ff' font-size='13'>Content</text><rect x='290' y='230' width='250' height='12' rx='6' fill='#1a2240'/><rect x='290' y='230' width='235' height='12' rx='6' fill='#ff6b3b'><animate attributeName='width' from='0' to='235' dur='1.5s' fill='freeze'/></rect><text x='550' y='241' fill='#9aa6d1' font-size='11'>94%</text>
 <rect x="600" y="100" width="260" height="190" rx="12" fill="#141b36" stroke="#2a3560"/>
-<text x="620" y="128" fill="#5a6694" font-size="11">NINJA WAY</text>
-<text x="620" y="158" fill="#ff8080" font-size="12">◆ BUILD</text><text x="620" y="176" fill="#c9d1f0" font-size="11">Clean, responsive web apps</text>
-<text x="620" y="206" fill="#8ab4ff" font-size="12">◆ SOLVE</text><text x="620" y="224" fill="#c9d1f0" font-size="11">DSA &amp; HackerRank in C++</text>
-<text x="620" y="254" fill="#7fe8ad" font-size="12">◆ AUTOMATE</text><text x="620" y="272" fill="#c9d1f0" font-size="11">6 hrs to save 6 minutes 😅</text>
+<text x="620" y="128" fill="#5a6694" font-size="11">MISSION RECORD</text>
+<text x="620" y="158" fill="#ff8080" font-size="12">◆ 1,000+ DELEGATES</text><text x="620" y="176" fill="#c9d1f0" font-size="11">Pravinyam 2026 · zero downtime</text>
+<text x="620" y="206" fill="#8ab4ff" font-size="12">◆ 7 YEARS CREATING</text><text x="620" y="224" fill="#c9d1f0" font-size="11">Weekend Drill travel vlogs</text>
+<text x="620" y="254" fill="#7fe8ad" font-size="12">◆ 816 FOLLOWERS</text><text x="620" y="272" fill="#c9d1f0" font-size="11">500+ connections on LinkedIn</text>
 </g></svg>
